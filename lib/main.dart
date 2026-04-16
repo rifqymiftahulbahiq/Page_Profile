@@ -51,7 +51,7 @@ class home extends StatelessWidget {
                         radius: 100.0,
                         backgroundImage: AssetImage('images/profil.jpg'),
                       ),
-                        Text("Ucup Leho", textAlign: TextAlign.center, style: TextStyle(fontSize: 16, color: Colors.black)
+                        Text("Ucup Gans", textAlign: TextAlign.center, style: TextStyle(fontSize: 16, color: Colors.black)
                         ),
                         Text("Vocational Hight School Student at SMK Wikrama Bogor", textAlign: TextAlign.center, style: TextStyle(fontSize: 16, color: Color(0xF9916B0D))
                         ),

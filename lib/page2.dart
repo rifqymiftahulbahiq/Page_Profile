@@ -11,63 +11,70 @@ class _Page2State extends State<Page2> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xFFEDE5DD),
+      backgroundColor: const Color(0xFFEDE5DD),
       appBar: AppBar(
-        backgroundColor: Color(0xFFEDE5DD),
+        backgroundColor: const Color(0xFFEDE5DD),
         elevation: 0,
-        iconTheme: IconThemeData(color: Colors.black),
+        iconTheme: const IconThemeData(color: Colors.black),
       ),
-
       body: SingleChildScrollView(
         child: Column(
           children: [
-            SizedBox(height: 20),
+            const SizedBox(height: 20),
 
-            CircleAvatar(
+            const CircleAvatar(
               radius: 50,
               backgroundImage: AssetImage('images/profil.jpg'),
             ),
 
-            SizedBox(height: 10),
+            const SizedBox(height: 10),
 
-            Text(
-              "Ucup Leho",
+            const Text(
+              "Ucup Gans",
               style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
             ),
 
-            SizedBox(height: 20),
+            const SizedBox(height: 20),
 
+            // Card About dengan warna kuning
             card(
               "About",
-              "Saya adalah murid SMK Wikrama yang masih menduduki bangku kelas xi saat ini dalam menempuh pelajaran.",
+              "Saya adalah murid SMK Wikrama yang masih menduduki bangku kelas XI saat ini dalam menempuh pelajaran.",
+              color: const Color.fromRGBO(252, 219, 138, 1),
             ),
 
+            // Card History tetap putih
             card(
               "History",
               "Officia ullamco esse fugiat ipsum incididunt ad laboris. Fugiat consectetur minim velit aliqua enim officia do fugiat exercitation velit cillum. Aliqua do officia exercitation enim cillum velit ipsum minim excepteur ipsum. Et occaecat quis laborum dolor. Sit ut eiusmod aliqua ullamco excepteur consequat dolore. Reprehenderit do deserunt duis enim pariatur aute excepteur.",
             ),
 
-            card("Skill", "HTML\nCSS\nJavascript"),
+            // Card Skill juga kuning
+            card(
+              "Skill",
+              "HTML\nCSS\nJavascript",
+              color: const Color.fromRGBO(252, 219, 138, 1),
+            ),
           ],
         ),
       ),
     );
   }
 
-  Widget card(String title, String isi) {
+  Widget card(String title, String isi, {Color color = Colors.white}) {
     return Container(
-      margin: EdgeInsets.all(10),
-      padding: EdgeInsets.all(15),
+      margin: const EdgeInsets.all(10),
+      padding: const EdgeInsets.all(15),
       width: double.infinity,
       decoration: BoxDecoration(
-        color: Colors.white,
+        color: color,
         borderRadius: BorderRadius.circular(10),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(title, style: TextStyle(fontWeight: FontWeight.bold)),
-          SizedBox(height: 8),
+          Text(title, style: const TextStyle(fontWeight: FontWeight.bold)),
+          const SizedBox(height: 8),
           Text(isi),
         ],
       ),
